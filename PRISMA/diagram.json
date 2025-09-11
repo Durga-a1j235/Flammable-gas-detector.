@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "author": "Durga Prasad Sadangi",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 48.6, "left": 85.8, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -90,
+      "left": 301.4,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -45.6,
+      "left": 97.8,
+      "attrs": { "volume": "0.1" }
+    },
+    { "type": "wokwi-gas-sensor", "id": "gas1", "top": 252.3, "left": 103, "attrs": {} },
+    { "type": "wokwi-led", "id": "led2", "top": -90, "left": 253.4, "attrs": { "color": "red" } }
+  ],
+  "connections": [
+    [ "gas1:VCC", "uno:5V", "red", [ "h9.6", "v66.3" ] ],
+    [ "gas1:GND", "uno:GND.2", "black", [ "h38.4", "v344.8" ] ],
+    [ "bz1:1", "uno:GND.1", "black", [ "v96", "h-19.2" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v86.4", "h-172.4" ] ],
+    [ "bz1:2", "uno:3", "red", [ "v144", "h124.4" ] ],
+    [ "gas1:DOUT", "uno:4", "green", [ "h0" ] ],
+    [ "led1:A", "uno:2", "red", [ "v0" ] ],
+    [ "led2:A", "uno:5", "red", [ "v0", "h19.2" ] ],
+    [ "led2:C", "uno:GND.1", "black", [ "v76.8", "h-66.8" ] ]
+  ],
+  "dependencies": {}
+}
